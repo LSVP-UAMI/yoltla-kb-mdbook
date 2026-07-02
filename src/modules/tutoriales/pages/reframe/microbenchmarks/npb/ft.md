@@ -197,7 +197,7 @@ npb@nas.nasa.gov
 
 ## Nodos de cómputo
 
-Unresolved directive in ft.adoc - include::partial\$reframe/nodos_computo.adoc\[\]
+{{#include ../../../../partials/reframe/nodos_computo.md}}
 
 
 ## Pruebas

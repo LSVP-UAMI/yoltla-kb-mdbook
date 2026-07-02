@@ -1,6 +1,7 @@
-<span style="color: #990819;">*Table1. Nodos de cómputo del cluster Yoltla*</span> 
+<span style="color: #990819;">*Nodos de cómputo del cluster Yoltla*</span> 
 
-<table>
+<div class="tabla-scroll">
+<table style="text-align: center;">
 <thead>
 
 <tr>
@@ -35,4 +36,4 @@
 
 </tbody>
 </table>
-
+</div>

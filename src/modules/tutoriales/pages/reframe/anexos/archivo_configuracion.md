@@ -176,7 +176,7 @@ en la sección environments que se describe en la siguiente sección.
 - `resources`: Este es un conjunto de recursos adicionales opcionales a los que las 
 pruebas pueden acceder de forma transparente.
 
-  Puede ver un ejemplo de uso en la sección [`extra_resources`](/reframe/anexos/referencia_api.xml#extra_resources).
+  Puede ver un ejemplo de uso en la sección [`extra_resources`](./referencia_api.md#extra_resources--).
   Para obtener más información de esta propiedad, consulte el siguiente
   [enlace](https://reframe-hpc.readthedocs.io/en/stable/config_reference.html#systems-.partitions-.resources-.options).
 

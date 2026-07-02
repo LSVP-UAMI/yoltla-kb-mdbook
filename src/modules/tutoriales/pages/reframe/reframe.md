@@ -89,7 +89,7 @@ y trabajar del modo usual:
 reframe [OPCIONES] COMANDO
 ```
 
-Para obtener más información, consulte la sección [Configuring ReFrame for Your Site](https://reframe-hpc.readthedocs.io/en/stable/configure.html#configuring-reframe-for-your-site) 
+Para obtener más información, consulte la sección [Configuring ReFrame for Your Site](https://reframe-hpc.readthedocs.io/en/v4.4.2/configure.html) 
 de la documentación oficial de ReFrame.
 
 

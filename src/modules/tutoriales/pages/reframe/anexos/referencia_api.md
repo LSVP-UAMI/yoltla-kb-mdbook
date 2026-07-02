@@ -218,7 +218,7 @@ de la documentación oficial de ReFrame.
   ### `num_gpus_per_node = 0`
 
   Número de GPU por nodo requeridas por esta prueba. Este atributo se traduce internamente como recurso.
-  Eche un vistazo al atributo [`extra_resources`](#extra_resources).
+  Eche un vistazo al atributo [`extra_resources`](#extra_resources--).
 
   El atributo `num_gpus_per_node` se traduce internamente al recurso `_rfm_gpu`, por lo que la
   configuración `self.num_gpus_per_node = 2` es equivalente a lo siguiente:
@@ -469,7 +469,7 @@ de la documentación oficial de ReFrame.
 - Decora una función para marcarla como una función de rendimiento.
 
   Para obtener más información, consulte la sección de 
-  [Pruebas de rendimiento](../scripts/pruebas_rendimiento.md#funciones_diferibles).
+  [Pruebas de rendimiento](../scripts/pruebas_rendimiento.md).
 
   - **Parámetros:**
 

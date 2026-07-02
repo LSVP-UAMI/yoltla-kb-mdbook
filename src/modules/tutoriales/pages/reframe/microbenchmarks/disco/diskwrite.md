@@ -46,9 +46,11 @@ A continuación se presenta la salida de una ejecución de esta prueba:
 
 4. Bytes copiados, tiempo de ejecución, velocidad final de escritura
 
+
 ## Nodos de cómputo
 
-Unresolved directive in diskwrite.adoc - include::partial\$reframe/nodos_computo.adoc\[\]
+{{#include ../../../../partials/reframe/nodos_computo.md}}
+
 
 ## Pruebas
 

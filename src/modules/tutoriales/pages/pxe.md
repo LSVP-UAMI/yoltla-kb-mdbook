@@ -43,7 +43,7 @@ realiza un respaldo del anterior, para conservarlo de futura referencia.
 
 ```admonish tip title=" "
 En caso de desear más información de la sintaxis del archivo de configuración de dnsmasq, 
-ver la página del manual correspondiente.[^1]
+ver la [página del manual correspondiente.](http://www.thekelleys.org.uk/dnsmasq/docs/dnsmasq-man.html)
 ```
 
 ```bash
@@ -483,5 +483,3 @@ local.
 ```bash
 Unresolved directive in pxe.adoc - include::example$rsyslog.conf[]
 ```
-
-[^1]: <http://www.thekelleys.org.uk/dnsmasq/docs/dnsmasq-man.html>

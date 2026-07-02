@@ -60,5 +60,3 @@
 
     - [Instalar nvgpu-smi-snmp](./modules/tutoriales/pages/nvgpu.md)
 
-    - [Nodos de acceso](./modules/tutoriales/partials/reframe/nodos_computo.md)
-

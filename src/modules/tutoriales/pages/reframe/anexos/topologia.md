@@ -12,7 +12,7 @@ Actualmente, ReFrame solo admite la detección automática de la información de
 procesador local o remota.
 
 Para obtener más información, consulte la sección 
-[Auto-detecting processor information](https://reframe-hpc.readthedocs.io/en/stable/configure.html#auto-detecting-processor-information) 
+[Auto-detecting processor information](https://reframe-hpc.readthedocs.io/en/v4.4.1/configure.html#auto-detecting-processor-information) 
 de la documentación oficial de ReFrame.
 
 

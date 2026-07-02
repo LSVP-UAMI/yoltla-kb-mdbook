@@ -20,7 +20,7 @@ ReFrame intentará ejecutar todas las funciones de rendimiento disponibles duran
 estapa de `performance` de la prueba, produciendo una sola variable de rendimiento por 
 cada una de las funciones de rendimiento disponibles.
 
-Para obtener más información, consulte la sección [Writing A Performance Test](https://reframe-hpc.readthedocs.io/en/stable/tutorial_basics.html#writing-a-performance-test) 
+Para obtener más información, consulte la sección [Writing A Performance Test](https://reframe-hpc.readthedocs.io/en/stable/tutorial.html) 
 de la documentación oficial de ReFrame.
 
 ## Ejemplos

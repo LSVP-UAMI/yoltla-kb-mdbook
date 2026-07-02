@@ -167,7 +167,7 @@ Solution Validates: avg error less than 1.000000e-13 on all three arrays
 
 ## Nodos de cómputo
 
-Unresolved directive in stream.adoc - include::partial\$reframe/nodos_computo.adoc\[\]
+{{#include ../../../../partials/reframe/nodos_computo.md}}
 
 
 ## Pruebas
@@ -870,4 +870,5 @@ Todos los resultados mostrados en esta sección fueron obtenidos en el mes de Ag
 
 - [Optimizing Memory Bandwidth on Stream Triad](https://www.intel.com/content/www/us/en/developer/articles/technical/optimizing-memory-bandwidth-on-stream-triad.html)
 
-- [AMD \| STREAM Benchmark](https://developer.amd.com/spack/stream-benchmark/)
+- [AMD | STREAM Benchmark](https://www.amd.com/en/developer/zen-software-studio/applications/spack/stream-benchmark.html)
+

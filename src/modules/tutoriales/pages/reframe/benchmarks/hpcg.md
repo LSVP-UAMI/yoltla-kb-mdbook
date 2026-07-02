@@ -326,7 +326,7 @@ en la fase de configuración de HPCG.
 
 ## Nodos de cómputo
 
-Unresolved directive in hpcg.adoc - include::partial\$reframe/nodos_computo.adoc\[\]
+{{#include ../../../partials/reframe/nodos_computo.md}}
 
 ## Pruebas
 
@@ -1099,6 +1099,6 @@ Todos los resultados mostrados en esta sección fueron obtenidos en el periodo d
 
 - [High Performance Conjugate Gradient Benchmark (HPCG)](https://github.com/hpcg-benchmark/hpcg)
 
-- [AMD \| HPCG](https://developer.amd.com/spack/hpcg-benchmark/)
+- [AMD | HPCG](https://www.amd.com/en/developer/zen-software-studio/applications/spack/hpcg-benchmark.html)
 
 

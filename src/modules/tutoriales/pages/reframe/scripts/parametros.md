@@ -13,7 +13,7 @@ Para cada valor de parámetro, ReFrame instanciará una prueba de regresión
 nombre del parámetro.
 
 Para obtener más información, consulte la sección 
-[Parameterizing a Regression Test](https://reframe-hpc.readthedocs.io/en/stable/tutorial_advanced.html#parameterizing-a-regression-test) 
+[Parameterizing a Regression Test](https://reframe-hpc.readthedocs.io/en/v4.4.0/tutorial_advanced.html) 
 de la documentación oficial de ReFrame.
 
 

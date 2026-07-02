@@ -8,8 +8,7 @@
     
 
     - [ReFrame](./modules/tutoriales/pages/reframe/reframe.md)
-        - [REVISAR ENLACE A "Configuring ReFrame for Your Site"]()
-
+        
         
         - [Scripts](./modules/tutoriales/pages/reframe/scripts/scripts.md)
 
@@ -18,12 +17,10 @@
                 
 
             - [Pruebas de rendimiento](./modules/tutoriales/pages/reframe/scripts/pruebas_rendimiento.md)
-                - [REVISAR ENLACE A "Writing A Performance Test"]()
                 
                 
             - [Parámetros](./modules/tutoriales/pages/reframe/scripts/parametros.md)
-                - [REVISAR ENLACE A "Parameterizing a Regression Test"]()
-                
+                                
 
             - [Lanzar pruebas](./modules/tutoriales/pages/reframe/scripts/lanzar_pruebas.md)
                 - REVISAR ENLACE A "keep_files" (titulo 3er grado (###))
@@ -34,8 +31,6 @@
             - [Gaussian](./modules/tutoriales/pages/reframe/aplicaciones/gaussian.md)
                         
             - [Gromacs](./modules/tutoriales/pages/reframe/aplicaciones/gromacs.md)
-                - REVISAR ENLACE A "HECBioSim" --> Error 404
-                - REVISAR ENLACE A "The HECBioSim Benchmarks" --> Error 404
                 
             - [Lammps](./modules/tutoriales/pages/reframe/aplicaciones/lammps.md)
 
@@ -47,57 +42,38 @@
         
         - [Benchmarks]()
             - [HPL](./modules/tutoriales/pages/reframe/benchmarks/hpl.md)
-            	- REVISAR SECCION #Nodos de cómputo (Unresolved directive in hpl.adoc - include::partial$reframe/nodos_computo.adoc[])
-                - REVISAR ENLACE "AMD \| HPL Benchmark"
 
             - [HPCG]()
-                - REVISAR SECCION #Nodos de cómputo (Unresolved directive in hpl.adoc - include::partial$reframe/nodos_computo.adoc[]) Unresolved directive in hpcg.adoc - include::partial\$reframe/nodos_computo.adoc\[\]
-                - REVISAR ENLACE "AMD \| HPCG"
 
         - [MicroBenchmarks]()
             
             - [Disco]()
                 - [DiskWrite]()
-                    - REVISAR SECCION #Nodos de cómputo (Unresolved directive in hpl.adoc - include::partial$reframe/nodos_computo.adoc[])
                     
                 
                 - [DiskRead]()
-                    - REVISAR SECCION #Nodos de cómputo (Unresolved directive in hpl.adoc - include::partial$reframe/nodos_computo.adoc[])
                 
             - [Memoria]()
                 - [memtester]()
-                    - REVISAR SECCION #Nodos de cómputo (Unresolved directive in hpl.adoc - include::partial$reframe/nodos_computo.adoc[])
 
                 - [STREAM]()
-                    - REVISAR ENLACE A "STREAM"
-                    - REVISAR ENLACE A "código fuente"
-                    - REVISAR SECCION #Nodos de cómputo (Unresolved directive in hpl.adoc - include::partial$reframe/nodos_computo.adoc[])
-                    - REVISAR ENLACE A "STREAM: Sustainable Memory Bandwidth in High Performance Computers"
-                    - REVISAR ENLACE A "AMD \| STREAM Benchmark"
-
+                    
             - [NPB]()
                 - [FT]()
-                    - REVISAR SECCION #Nodos de cómputo (Unresolved directive in hpl.adoc - include::partial$reframe/nodos_computo.adoc[])
 
             - [OSU]()
                 - [Bandwidth]()
-                    - REVISAR SECCION #Nodos de cómputo (Unresolved directive in hpl.adoc - include::partial$reframe/nodos_computo.adoc[])
 
                 - [Latency]() 
                     
         - [Anexos]()
             - [Archivo de configuración]()
-                - REVISAR ENLACE A "extra_resources" ((/reframe/anexos/referencia_api.xml#extra_resources).)
 
             - [Topología]()
-                - REVISAR ENLACE A "Auto-detecting processor information"
 
 
             - [Referencias del API]()
-                - REVISAR ENLACE A "extra_resources"
-                - REVISAR ENLACE A "Pruebas de rendimiento"
-                - REVISAR ORDEN DE TITULOS (de clases_base_prueba a test_decorators )
-
+                
     - [Spack]()
         - [Aplicaciones]()
         - [Instalar aplicaciones]()
@@ -107,7 +83,6 @@
         - [Control de acceso para KB]()
 
     - [Instalar y configurar pxe]()
-        - REVISAR ENLACE A "página del manual correspondiente."
         - REVISAR ENLACE A "versión 6.1"
         - REVISAR ENLACE A "las opciones que puede mandar rsyslog"
 
@@ -116,6 +91,9 @@
         - REVISAR EL "Example 1. Para configurar el nodo maestro como gateway"
 
     - [Instalar nvgpu-smi-snmp]()
+
+
+************************************************************************************************
 
 
 - [REVISAR ENLACE A ""]()

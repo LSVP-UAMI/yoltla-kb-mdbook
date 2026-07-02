@@ -53,7 +53,7 @@ A continuación se presenta la salida de una ejecución de esta prueba:
 
 ## Nodos de cómputo
 
-Unresolved directive in bandwidth.adoc - include::partial\$reframe/nodos_computo.adoc\[\]
+{{#include ../../../../partials/reframe/nodos_computo.md}}
 
 
 ## Pruebas

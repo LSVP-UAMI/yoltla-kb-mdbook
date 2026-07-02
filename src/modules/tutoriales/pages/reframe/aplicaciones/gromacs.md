@@ -202,7 +202,7 @@ predeterminado, para este trabajo se usaron los siguientes :
 ## The HECBioSim Benchmarks (Junio 2022)
 
 El conjunto de pruebas
-[HECBioSim](https://www.hecbiosim.ac.uk/access-hpc/benchmarks)
+[HECBioSim](https://www.hecbiosim.org/access-hpc/hpc-benchmarking-suite)
 consiste en un conjunto de pruebas comparativas simples para una
 serie de motores de dinámica molecular (MD) populares, cada uno de los cuales se establece en un
 recuento de átomos diferente.
@@ -1045,7 +1045,7 @@ posible.
 
 [Gromacs](http://www.gromacs.org/)
 
-[The HECBioSim Benchmarks](https://www.hecbiosim.ac.uk/access-hpc/benchmarks)
+[The HECBioSim Benchmarks](https://www.hecbiosim.org/access-hpc/hpc-benchmarking-suite)
 
 [mdrun performance](https://manual.gromacs.org/documentation/current/user-guide/mdrun-performance.html)
 

@@ -291,7 +291,8 @@ End of Tests.
 
 ## Nodos de cómputo
 
-Unresolved directive in hpl.adoc - include::partial\$reframe/nodos_computo.adoc\[\]
+{{#include ../../../partials/reframe/nodos_computo.md}}
+
 
 ## Pruebas
 
@@ -1448,4 +1449,4 @@ Todos los resultados mostrados en esta sección fueron obtenidos en el mes de Fe
 
 - [How do I tune my HPL.dat file?](https://www.advancedclustering.com/act_kb/tune-hpl-dat-file/)
 
-- [AMD \| HPL Benchmark](https://developer.amd.com/spack/hpl-benchmark/)
+- [AMD | HPL Benchmark](https://www.amd.com/en/developer/zen-software-studio/applications/spack/hpl-benchmark.html)

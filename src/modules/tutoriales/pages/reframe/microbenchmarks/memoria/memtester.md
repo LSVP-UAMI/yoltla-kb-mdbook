@@ -172,7 +172,7 @@ bits circundantes en la misma word32, o en las word32s anteriores y posteriores.
 
 ## Nodos de cómputo
 
-Unresolved directive in memtester.adoc - include::partial\$reframe/nodos_computo.adoc\[\]
+{{#include ../../../../partials/reframe/nodos_computo.md}}
 
 
 ## Scripts
