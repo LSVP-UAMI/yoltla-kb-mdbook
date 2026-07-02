@@ -203,7 +203,8 @@ Si no crea el directorio *logs* obtendrá el siguiente mensaje:
 
 <span style="color: #990819;">*Tabla 4. Ancho de banda de los nodos NC*</span>
 
-<table>
+<div class="tabla-scroll">
+<table style="text-align: center;">
 <thead>
 
 <tr>
@@ -289,13 +290,15 @@ Si no crea el directorio *logs* obtendrá el siguiente mensaje:
 
 </tbody>
 </table>
+</div>
 
 
 ### Nodos TTv1
 
 <span style="color: #990819;">*Tabla 5. Ancho de banda de los nodos TTv1*</span>
 
-<table>
+<div class="tabla-scroll">
+<table style="text-align: center;">
 <thead>
 
 <tr>
@@ -341,13 +344,15 @@ Si no crea el directorio *logs* obtendrá el siguiente mensaje:
 
 </tbody>
 </table>
+</div>
 
 
 ### Nodos TTv2
 
 <span style="color: #990819;">*Tabla 6. Ancho de banda de los nodos TTv2*</span>
 
-<table>
+<div class="tabla-scroll">
+<table style="text-align: center;">
 <thead>
 
 <tr>
@@ -393,13 +398,15 @@ Si no crea el directorio *logs* obtendrá el siguiente mensaje:
 
 </tbody>
 </table>
+</div>
 
 
 ### Yoltla
 
 <span style="color: #990819;">*Tabla 7. Ancho de banda del cluster Yoltla*</span>
 
-<table>
+<div class="tabla-scroll">
+<table style="text-align: center;">
 <thead>
 
 <tr>
@@ -431,6 +438,7 @@ Si no crea el directorio *logs* obtendrá el siguiente mensaje:
 
 </tbody>
 </table>
+</div>
 
 \
 <span style="color: #1285E3;">Ancho de banda del cluster Yoltla</span>

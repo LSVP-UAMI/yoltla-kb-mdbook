@@ -36,8 +36,6 @@
             - [Gromacs](./modules/tutoriales/pages/reframe/aplicaciones/gromacs.md)
                 - REVISAR ENLACE A "HECBioSim" --> Error 404
                 - REVISAR ENLACE A "The HECBioSim Benchmarks" --> Error 404
-                - [REVISAR AJUSTE DE TABLAS]()
-                TABLAS MUY GRANDES, DE "20K atom system --3NIR Crambin --> Performance Tetramers Benchmark en nodos NC"
                 
             - [Lammps](./modules/tutoriales/pages/reframe/aplicaciones/lammps.md)
 
@@ -51,12 +49,10 @@
             - [HPL](./modules/tutoriales/pages/reframe/benchmarks/hpl.md)
             	- REVISAR SECCION #Nodos de cómputo (Unresolved directive in hpl.adoc - include::partial$reframe/nodos_computo.adoc[])
                 - REVISAR ENLACE "AMD \| HPL Benchmark"
-                TABLAS MUY GRANDES --> "t4, t5, t8, t9, t12, t13"
 
             - [HPCG]()
                 - REVISAR SECCION #Nodos de cómputo (Unresolved directive in hpl.adoc - include::partial$reframe/nodos_computo.adoc[]) Unresolved directive in hpcg.adoc - include::partial\$reframe/nodos_computo.adoc\[\]
                 - REVISAR ENLACE "AMD \| HPCG"
-                TABLAS MUY GRANDES --> t4, t5, t6, t7, t8, t9, 
 
         - [MicroBenchmarks]()
             
@@ -78,12 +74,10 @@
                     - REVISAR SECCION #Nodos de cómputo (Unresolved directive in hpl.adoc - include::partial$reframe/nodos_computo.adoc[])
                     - REVISAR ENLACE A "STREAM: Sustainable Memory Bandwidth in High Performance Computers"
                     - REVISAR ENLACE A "AMD \| STREAM Benchmark"
-                    TODAS LAS TABLAS MUY GRANDES
 
             - [NPB]()
                 - [FT]()
                     - REVISAR SECCION #Nodos de cómputo (Unresolved directive in hpl.adoc - include::partial$reframe/nodos_computo.adoc[])
-                    - REVISA AJUSTE DE TABLAS
 
             - [OSU]()
                 - [Bandwidth]()

@@ -53,7 +53,8 @@ iteraciones que se ejecutan en nodos completos por partición, 1 proceso por cor
 
 ![Figure osu](../../../../images/Reframe/microBenchmarks/osu/latency/Figure_osu.png)
 
-<table>
+<div class="tabla-scroll">
+<table style="text-align: center;">
 <thead>
 
 <tr>
@@ -98,6 +99,7 @@ iteraciones que se ejecutan en nodos completos por partición, 1 proceso por cor
 
 </tbody>
 </table>
+</div>
 
 Observamos una latencia consistente en los diferentes tipo de nodos presente en el cluster Yoltla.
 

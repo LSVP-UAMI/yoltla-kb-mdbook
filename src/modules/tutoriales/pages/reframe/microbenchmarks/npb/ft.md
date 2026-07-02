@@ -210,7 +210,9 @@ tablas se da un resumen de las pruebas realizadas:
 
 <span style="color: #990819;">*Tabla 1. Pruebas en los nodos NC*</span>
 
-<table border="1">
+<div class="tabla-scroll">
+<table style="text-align: center;">
+<thead>
 
 <tr>
 <th rowspan="2">Número de nodos</th>
@@ -224,6 +226,9 @@ tablas se da un resumen de las pruebas realizadas:
 <th>Y</th>
 <th>Z</th>
 </tr>
+
+</thead>
+<tbody>
 
 <tr>
 <td>1</td><td>1</td><td>512</td><td>512</td><td>512</td><td>20</td>
@@ -249,12 +254,16 @@ tablas se da un resumen de las pruebas realizadas:
 <td>1</td><td>20</td><td>512</td><td>512</td><td>512</td><td>20</td>
 </tr>
 
+</tbody>
 </table>
+</div>
 
 \
 <span style="color: #990819;">*Tabla 2. Pruebas en los nodos TTv1*</span>
 
-<table border="1">
+<div class="tabla-scroll">
+<table style="text-align: center;">
+<thead>
 
 <tr>
 <th rowspan="2">Número de nodos</th>
@@ -268,6 +277,9 @@ tablas se da un resumen de las pruebas realizadas:
 <th>Y</th>
 <th>Z</th>
 </tr>
+
+</thead>
+<tbody>
 
 <tr>
 <td>1</td><td>1</td><td>512</td><td>512</td><td>512</td><td>20</td>
@@ -293,12 +305,16 @@ tablas se da un resumen de las pruebas realizadas:
 <td>1</td><td>20</td><td>512</td><td>512</td><td>512</td><td>20</td>
 </tr>
 
+</tbody>
 </table>
+</div>
 
 \
 <span style="color: #990819;">*Tabla 3. Pruebas en los nodos TTv2*</span>
 
-<table border="1">
+<div class="tabla-scroll">
+<table style="text-align: center;">
+<thead>
 
 <tr>
 <th rowspan="2">Número de nodos</th>
@@ -312,6 +328,10 @@ tablas se da un resumen de las pruebas realizadas:
 <th>Y</th>
 <th>Z</th>
 </tr>
+
+</thead>
+<tbody>
+
 
 <tr>
 <td>1</td><td>1</td><td>512</td><td>512</td><td>512</td><td>20</td>
@@ -341,7 +361,9 @@ tablas se da un resumen de las pruebas realizadas:
 <td>1</td><td>32</td><td>512</td><td>512</td><td>512</td><td>20</td>
 </tr>
 
+</tbody>
 </table>
+</div>
 
 
 ## Scripts
@@ -511,7 +533,9 @@ Si no crea el directorio *logs* obtendrá el siguiente mensaje:
 
 <span style="color: #990819;">*Tabla 4. Resultados del benchmark FT en los nodos NC*</span>
 
-<table border="1">
+<div class="tabla-scroll">
+<table style="text-align: center;">
+<thead>
 
 <tr>
 <th rowspan="2">No. de ejecuciones</th>
@@ -529,6 +553,9 @@ Si no crea el directorio *logs* obtendrá el siguiente mensaje:
 <th>Máximo</th>
 <th>σ</th>
 </tr>
+
+</thead>
+<tbody>
 
 <tr>
 <td>10</td><td>1</td><td>512</td><td>512</td><td>512</td><td>215.59</td><td>210.69</td><td>222.27</td><td>4.36</td>
@@ -554,14 +581,18 @@ Si no crea el directorio *logs* obtendrá el siguiente mensaje:
 <td>10</td><td>20</td><td>512</td><td>512</td><td>512</td><td>15.34</td><td>14.54</td><td>16.04</td><td>0.59</td>
 </tr>
 
+</tbody>
 </table>
+</div>
 
 
 ### Nodos TTv1
 
 <span style="color: #990819;">*Tabla 5. Resultados del benchmark FT en los nodos TTv1*</span>
 
-<table border="1">
+<div class="tabla-scroll">
+<table style="text-align: center;">
+<thead>
 
 <tr>
 <th rowspan="2">No. de ejecuciones</th>
@@ -579,6 +610,9 @@ Si no crea el directorio *logs* obtendrá el siguiente mensaje:
 <th>Máximo</th>
 <th>σ</th>
 </tr>
+
+</thead>
+<tbody>
 
 <tr>
 <td>10</td><td>1</td><td>512</td><td>512</td><td>512</td><td>235.11</td><td>198.26</td><td>245.32</td><td>16.26</td>
@@ -604,16 +638,18 @@ Si no crea el directorio *logs* obtendrá el siguiente mensaje:
 <td>10</td><td>20</td><td>512</td><td>512</td><td>512</td><td>14.27</td><td>14.03</td><td>15.13</td><td>0.30</td>
 </tr>
 
+</tbody>
 </table>
+</div>
 
 
 ### Nodos TTv2
 
 <span style="color: #990819;">*Tabla 6. Resultados del benchmark FT en los nodos TTv2*</span>
 
-</style>
-
-<table class="tabla-rendimiento">
+<div class="tabla-scroll">
+<table style="text-align: center;">
+<thead>
 
 <tr>
 <th rowspan="2">No. de ejecuciones</th>
@@ -631,6 +667,9 @@ Si no crea el directorio *logs* obtendrá el siguiente mensaje:
 <th>Máximo</th>
 <th>σ</th>
 </tr>
+
+</thead>
+<tbody>
 
 <tr>
 <td>10</td><td>1</td><td>512</td><td>512</td><td>512</td><td>428.25</td><td>220.20</td><td>584.73</td><td>167.99</td>
@@ -660,7 +699,9 @@ Si no crea el directorio *logs* obtendrá el siguiente mensaje:
 <td>10</td><td>32</td><td>512</td><td>512</td><td>512</td><td>17.27</td><td>10.89</td><td>24.86</td><td>5.33</td>
 </tr>
 
+</tbody>
 </table>
+</div>
 
 
 ### Yoltla
