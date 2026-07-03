@@ -270,7 +270,7 @@ como los correspondientes a las imágenes de instalación en una carpeta accesib
 
 Para comenzar la instalación por PXE se requieren la imagen del kernel y de initrd, las 
 cuales obtendremos del iso oficial de CentOS. Correspondiente a la versión que se desea 
-instalar en los clientes. En este caso la [versión 6.1](http://mirror.math.princeton.edu/pub/centos/6.10/isos/x86_64/CentOS-6.10-x86_64-minimal.iso).
+instalar en los clientes. En este caso la [versión 6.10-x86_64-minimal.iso](https://vault.centos.org/6.10/isos/x86_64/).
 
 Se monta la imagen de disco en la ruta **/mnt**
 
@@ -468,7 +468,7 @@ diagnosticar el proceso de instalación mientras este transcurre.
 ```admonish note title=" "
 Dado que el servicio de logs ha sido centralizado en los sistemas que cuentan con systemd, 
 el manual está enfocado en estos sistemas. Al momento de agregar los registros remotos al 
-diario local, se debe hacer considerando [las opciones que puede mandar rsyslog](https://www.rsyslog.com/doc/master/configuration/properties.html) 
+diario local, se debe hacer considerando [las opciones que puede mandar rsyslog](https://docs.rsyslog.com/doc/configuration/properties.html) 
 y ajustando estas a [los parámetros que recibe journal](https://www.freedesktop.org/software/systemd/man/systemd.journal-fields.html).
 ```
 

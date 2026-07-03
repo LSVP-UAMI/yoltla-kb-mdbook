@@ -1,0 +1,18 @@
+DEFAULT menu.c32
+PROMPT 0
+TIMEOUT 50
+ONTIMEOUT local
+PXERETRY 3
+
+
+MENU TITLE ########## Menu de arranque PXE ##########
+
+LABEL 1
+	MENU LABEL ^1) Instalar CentOS 6.10 para maquinas de post
+	KERNEL centos6/vmlinuz
+	APPEND initrd=centos6/initrd.img syslog=pxeserver loglevel=info ip=dhcp ks=http://pxeserver/kickstart/ks-preprocesamiento.cfg nomodeset net.ifnames=0 biosdevname=0 text ksdevice=eth0 noipv6
+
+
+LABEL local
+	MENU LABEL ^2) Arrancar desde disco local
+	LOCALBOOT -1

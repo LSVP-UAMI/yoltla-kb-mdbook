@@ -1,4 +1,6 @@
-# Descripción
+# NAS Parallel Benchmarks
+
+## Descripción
 
 Los NAS Parallel Benchmarks (NPB) son un pequeño conjunto de programas diseñados para 
 ayudar a evaluar el rendimiento de las supercomputadoras paralelas. Los benchmarks se 

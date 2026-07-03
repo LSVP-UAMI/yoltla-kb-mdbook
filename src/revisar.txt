@@ -23,7 +23,6 @@
                                 
 
             - [Lanzar pruebas](./modules/tutoriales/pages/reframe/scripts/lanzar_pruebas.md)
-                - REVISAR ENLACE A "keep_files" (titulo 3er grado (###))
                 
 
         - [Aplicaciones](./modules/tutoriales/pages/reframe/aplicaciones/aplicaciones.md)
@@ -83,12 +82,8 @@
         - [Control de acceso para KB]()
 
     - [Instalar y configurar pxe]()
-        - REVISAR ENLACE A "versión 6.1"
-        - REVISAR ENLACE A "las opciones que puede mandar rsyslog"
 
     - [Instalar y configurar slurm]()
-        - REVISAR ENLACE A "https://slurm.schedmd.com/configurator.easy.html"
-        - REVISAR EL "Example 1. Para configurar el nodo maestro como gateway"
 
     - [Instalar nvgpu-smi-snmp]()
 

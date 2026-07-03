@@ -359,7 +359,7 @@ de T3, la selección T1 también seleccionaría T2 y T3.
   - La salida estándar y el error estándar de la fase de ejecución, si no es una prueba de 
   solo compilación.
 
-  - Cualquier archivo adicional especificado por el atributo [`keep_files`](../anexos/referencia_api.md#variables)
+  - Cualquier archivo adicional especificado por el atributo [`keep_files`](../anexos/referencia_api.md#keep_files--)
   de prueba de regresión.
 
   Esta opción también se puede configurar con la variable de ambiente `RFM_OUTPUT_DIR` o 

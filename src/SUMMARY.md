@@ -34,10 +34,10 @@
                 - [memtester](./modules/tutoriales/pages/reframe/microbenchmarks/memoria/memtester.md)
                 - [STREAM](./modules/tutoriales/pages/reframe/microbenchmarks/memoria/stream.md)
 
-            - [NPB]()
+            - [NPB](./modules/tutoriales/pages/reframe/microbenchmarks/npb/npb.md)
                 - [FT](./modules/tutoriales/pages/reframe/microbenchmarks/npb/ft.md)
 
-            - [OSU]()
+            - [OSU](./modules/tutoriales/pages/reframe/microbenchmarks/osu/osu.md)
                 - [Bandwidth](./modules/tutoriales/pages/reframe/microbenchmarks/osu/bandwidth.md)
                 - [Latency](./modules/tutoriales/pages/reframe/microbenchmarks/osu/latency.md) 
 
@@ -59,4 +59,5 @@
     - [Instalar y configurar slurm](./modules/tutoriales/pages/instalar_slurm.md)
 
     - [Instalar nvgpu-smi-snmp](./modules/tutoriales/pages/nvgpu.md)
+
 

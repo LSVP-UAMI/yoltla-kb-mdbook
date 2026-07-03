@@ -84,17 +84,18 @@ opción al kernel
 
 <span style="color: #990819;">*Example 1. Para configurar el nodo maestro como gateway*</span> 
 
-Asumiendo que el nodo maestro tiene dos interfaces de red
+>Asumiendo que el nodo maestro tiene dos interfaces de red
+>
+>- **eth0** : Salida a los nodos de cómputo
+>
+>- **eth1** : salida a internet
+>
+>Se ejecutan los siguientes comandos
+>```
+>sysctl -w net.ipv4.ip_forward=1
+>iptables -t nat -A POSTROUTING -o eth1 -j MASQUERADE
+>```
 
-- **eth0** : Salida a los nodos de cómputo
-
-- **eth1** : salida a internet
-
-Se ejecutan los siguientes comandos
-```bash
-sysctl -w net.ipv4.ip_forward=1
-iptables -t nat -A POSTROUTING -o eth1 -j MASQUERADE
-```
 
 <span style="color: #990819;">*para crear configurar las llaves*</span> 
 

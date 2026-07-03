@@ -1,4 +1,6 @@
-# Descripción
+# OSU Micro-Benchmarks
+
+## Descripción
 
 El conjunto [OSU Micro-Benchmarks](http://mvapich.cse.ohio-state.edu/benchmarks/) 
 presentan una serie de benchmarks de `MPI` que miden el rendimiento de varias 
@@ -17,7 +19,7 @@ MPI_Scatter y colectivos vectoriales.
 banda unilateral, latencia unilateral, latencia de acumulación unilateral, etc.
 
 
-# Referencias
+## Referencias
 
 - [OSU micro-benchmarks](http://mvapich.cse.ohio-state.edu/benchmarks/)
 
