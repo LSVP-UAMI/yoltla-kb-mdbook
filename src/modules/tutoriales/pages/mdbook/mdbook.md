@@ -1,19 +1,21 @@
 # mdBook
 
+
 ## Requisitos previos
 
 Antes de comenzar, es indispensable instalar y configurar las siguientes aplicaciones:
 
-* Docker
-* Docker Compose
-* Git
+* [Docker](https://docs.docker.com/engine/install/)
+* [Docker Compose](https://docs.docker.com/compose/install/)
+* [Git](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
+
 
 ## Clonar el repositorio
 
 Clone el repositorio en el que se encuentra la configuración de mdBook:
 
 ```bash
-$ git clone git@github.com:LSVP-UAMI/yoltla-kb-mdbook.git
+git clone git@github.com:LSVP-UAMI/yoltla-kb-mdbook.git
 ```
 
 Navegue al directorio raíz del repositorio:
@@ -28,25 +30,37 @@ y cambie a la rama `develop`:
 $ git checkout develop
 ```
 
+
 ## Estructura del proyecto
 
 La estructura general del proyecto es similar a la siguiente:
 
 ```text
 yoltla-kb-mdbook
+├── book
 ├── book.toml
 ├── compose.yml
 ├── Dockerfile
 ├── README.md
+|   :
+|   :
 ├── src
 │   ├── SUMMARY.md
-│   ├── index.md
-│   └── ...
-├── theme
-│   ├── css
-│   └── ...
-└── plugins
+│   └── modules
+|       ├── tutoriales
+|       |   ├── attachments
+|       |   ├── exmples
+|       |   ├── images
+|       |   ├── pages
+|       |   ├── :
+|       |   └── :
+|       ├── mantenimineto
+|       ├── :
+|       └── :
+|
+└── theme
 ```
+
 
 ### Descripción de los archivos principales
 
@@ -57,10 +71,6 @@ yoltla-kb-mdbook
 * **compose.yml**
 
   Define el servicio Docker que ejecutará mdBook, así como los puertos, volúmenes y configuración necesaria para el entorno de desarrollo.
-
-* **Dockerfile**
-
-  Construye la imagen Docker con todas las herramientas necesarias para generar la documentación.
 
 * **src/**
 
@@ -74,7 +84,7 @@ yoltla-kb-mdbook
 
   Contiene las personalizaciones del tema, hojas de estilo (CSS), JavaScript e imágenes.
 
----
+
 
 ## Construir la imagen
 
@@ -104,7 +114,6 @@ Successfully built xxxxxxxxxxxx
 Successfully tagged yoltla-kb-mdbook:latest
 ```
 
----
 
 ## Iniciar el servidor
 
