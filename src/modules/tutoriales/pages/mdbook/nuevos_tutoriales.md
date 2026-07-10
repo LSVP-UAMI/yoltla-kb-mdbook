@@ -1,13 +1,16 @@
 # Nuevos tutoriales
 
+
 ## Requisitos previos
 
-Para agregar un nuevo tutorial a **Yoltla Knowledge Base** utilizando **mdBook** es necesario contar con:
+Para agregar un nuevo tutorial a **Yoltla Knowledge Base** utilizando **mdBook** es 
+necesario contar con:
 
-* Git
-* Docker
-* Docker Compose
+* [Docker](https://docs.docker.com/engine/install/)
+* [Docker Compose](https://docs.docker.com/compose/install/)
+* [Git](https://git-scm.com/book/es/v2/Inicio---Sobre-el-Control-de-Versiones-Instalaci%C3%B3n-de-Git)
 * El entorno de mdBook previamente configurado.
+
 
 ## Clonar el repositorio
 
@@ -29,12 +32,14 @@ Cambie a la rama `develop`:
 $ git checkout develop
 ```
 
+
 ## Agregar un nuevo tutorial
 
-Navegue al directorio donde se almacenan los tutoriales.
+Desde el directorio raíz del repositorio, navegue al directorio donde se almacenan 
+los tutoriales.
 
 ```bash
-$ cd src/tutoriales
+$ cd src/modules/tutoriales/pages
 ```
 
 Cree un nuevo archivo Markdown:
@@ -45,28 +50,56 @@ $ vim nuevo_tutorial.md
 
 Escriba el contenido del nuevo tutorial y guarde los cambios.
 
+
 ## Actualizar la navegación
 
-Para que el nuevo tutorial aparezca en el menú lateral de mdBook es necesario modificar el archivo:
+Para que el nuevo tutorial aparezca en el menú lateral de mdBook es necesario modificar 
+el archivo `SUMMARY.md`:
+
+Ubicación del archivo `SUMMARY.md`: 
+```text
+yoltla-kb-mdbook
+├── book
+├── book.toml
+|   :
+├── src
+│   ├── SUMMARY.md
+│   └── modules
+|       ├── tutoriales
+|       |    ├──pages
+|       |    |   ├── mdbook
+|       |    |   ├── ngonx
+|       |    |   └── :
+|       |    ├── examples
+|       |    ├── images
+|       |    :
+|       |    :
+|       ├── mantenimineto
+|       ├── :
+└── theme
+```
+
+Desde el directorio raíz del repositorio ejecute: 
 
 ```bash
-$ vim ../SUMMARY.md
+$ vim src/SUMMARY.md
 ```
 
 Agregue una nueva entrada con el siguiente formato:
 
 ```markdown
-- [Nuevo tutorial](tutoriales/nuevo_tutorial.md)
+- [Nuevo tutorial](./modules/tutoriales/pages/nuevo_tutorial.md)
 ```
 
 Guarde los cambios.
+
 
 ## Subir los cambios al repositorio
 
 Agregue los archivos modificados:
 
 ```bash
-$ git add src/tutoriales/nuevo_tutorial.md
+$ git add src/modules/tutoriales/pages/nuevo_tutorial.md
 $ git add src/SUMMARY.md
 ```
 
@@ -82,59 +115,14 @@ Suba los cambios al repositorio remoto:
 $ git push
 ```
 
-## Actualizar el sitio web
-
-Si el contenedor de mdBook ya se encuentra en ejecución, verifique su identificador mediante:
-
-```bash
-$ docker ps
-```
-
-Obtendrá una salida similar a:
-
-```text
-CONTAINER ID   IMAGE                STATUS          PORTS
-b3c7f09ad4ae   yoltla-kb-mdbook     Up 5 minutes    0.0.0.0:3000->3000/tcp
-```
-
-Ingrese al contenedor:
-
-```bash
-$ docker exec -it <CONTAINER ID> bash
-```
-
-o, si la imagen utiliza Alpine Linux:
-
-```bash
-$ docker exec -it <CONTAINER ID> sh
-```
-
-Una vez dentro del contenedor ejecute:
-
-```bash
-$ mdbook build
-```
-
-Si la construcción finaliza correctamente observará un mensaje similar a:
-
-```text
-Book building has finished successfully.
-```
-
-Si el servidor de desarrollo está ejecutándose mediante:
-
-```bash
-$ mdbook serve --hostname 0.0.0.0
-```
-
-el sitio se reconstruirá automáticamente cada vez que se modifique un archivo Markdown, por lo que no será necesario ejecutar nuevamente `mdbook build`.
 
 ## Verificar el sitio web
 
 Abra un navegador y acceda a:
 
 ```text
-http://localhost:3000
+http://localhost:4000
 ```
 
-Compruebe que el nuevo tutorial aparece en el menú de navegación y que su contenido se visualiza correctamente.
+Compruebe que el nuevo tutorial aparece en el menú de navegación y que su contenido 
+se visualiza correctamente.

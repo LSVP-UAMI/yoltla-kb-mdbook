@@ -15,7 +15,7 @@ Antes de comenzar, es indispensable instalar y configurar las siguientes aplicac
 Clone el repositorio en el que se encuentra la configuración de mdBook:
 
 ```bash
-git clone git@github.com:LSVP-UAMI/yoltla-kb-mdbook.git
+$ git clone git@github.com:LSVP-UAMI/yoltla-kb-mdbook.git
 ```
 
 Navegue al directorio raíz del repositorio:
@@ -48,12 +48,16 @@ yoltla-kb-mdbook
 │   ├── SUMMARY.md
 │   └── modules
 |       ├── tutoriales
-|       |   ├── attachments
-|       |   ├── exmples
-|       |   ├── images
-|       |   ├── pages
-|       |   ├── :
-|       |   └── :
+|       |    ├──pages
+|       |    |   ├── mdbook
+|       |    |   ├── ngonx
+|       |    |   ├── reframe
+|       |    |   ├── :
+|       |    |   └── :
+|       |    ├── examples
+|       |    ├── images
+|       |    :
+|       |    :
 |       ├── mantenimineto
 |       ├── :
 |       └── :
@@ -85,36 +89,6 @@ yoltla-kb-mdbook
   Contiene las personalizaciones del tema, hojas de estilo (CSS), JavaScript e imágenes.
 
 
-
-## Construir la imagen
-
-Desde el directorio raíz del proyecto ejecute:
-
-```bash
-$ docker compose build
-```
-
-o, si utiliza Docker Compose clásico:
-
-```bash
-$ docker-compose build
-```
-
-Durante este proceso Docker:
-
-* descarga la imagen base;
-* instala mdBook;
-* instala los preprocessors configurados;
-* genera la imagen que será utilizada para construir y servir el sitio.
-
-Al finalizar deberá observar un mensaje similar al siguiente:
-
-```text
-Successfully built xxxxxxxxxxxx
-Successfully tagged yoltla-kb-mdbook:latest
-```
-
-
 ## Iniciar el servidor
 
 Desde el directorio raíz del proyecto ejecute:
@@ -123,22 +97,29 @@ Desde el directorio raíz del proyecto ejecute:
 $ docker compose up -d
 ```
 
-o
+o simplemente ejecute: 
 
 ```bash
-$ docker-compose up -d
+$ docker compose up
 ```
 
-Deberá obtener una salida similar a la siguiente:
+Durante este proceso Docker:
+
+* Descarga la imagen base;
+* Instala mdBook;
+* Instala los preprocessors configurados;
+* Genera la imagen que será utilizada para construir y servir el sitio.
+
+Al finalizar deberá observar un mensaje similar al siguiente:
 
 ```text
-Creating network "yoltla-kb-mdbook_default" ...
-Creating mdbook ... done
+[+] Running 2/2
+ ✔ Container Yoltla_Kb_Mdbook  Recreated
+ ✔ Container Yoltla_Kb_Mdbook  Started
 ```
 
 El parámetro `-d` ejecuta el contenedor en segundo plano.
 
----
 
 ## Verificar el contenedor
 
@@ -151,21 +132,14 @@ $ docker ps
 Obtendrá una salida similar a:
 
 ```text
-CONTAINER ID   IMAGE                  STATUS          PORTS
-b3c7f09ad4ae   yoltla-kb-mdbook       Up 20 seconds   0.0.0.0:3000->3000/tcp
+CONTAINER ID   IMAGE                         STATUS          PORTS
+b3c7f09ad4ae   peaceiris/mdbook:latest       Up 20 seconds   0.0.0.0:3000->3000/tcp
 ```
 
----
 
 ## Acceder al contenedor
 
 Para ingresar al contenedor ejecute:
-
-```bash
-$ docker exec -it <CONTAINER ID> bash
-```
-
-o, si la imagen utiliza Alpine Linux:
 
 ```bash
 $ docker exec -it <CONTAINER ID> sh
@@ -174,94 +148,47 @@ $ docker exec -it <CONTAINER ID> sh
 Una vez dentro del contenedor aparecerá un prompt similar a:
 
 ```bash
-root@container:/workspace#
+/book #
 ```
 
----
-
-## Construir el libro
-
-Dentro del contenedor ejecute:
-
-```bash
-$ mdbook build
+Para salir del contenedor ejecute:
+```
+# exit
 ```
 
-Este comando:
-
-* procesa todos los archivos Markdown;
-* genera la tabla de contenido definida en `SUMMARY.md`;
-* ejecuta los preprocessors configurados;
-* convierte el contenido a HTML;
-* genera el sitio completo dentro del directorio:
-
-```text
-book/
-```
-
-Si la construcción finaliza correctamente observará un mensaje similar a:
-
-```text
-Book building has finished successfully.
-```
-
----
-
-## Ejecutar el servidor de desarrollo
-
-Para visualizar automáticamente los cambios mientras se edita la documentación, ejecute:
-
-```bash
-$ mdbook serve --hostname 0.0.0.0
-```
-
-Cada vez que un archivo Markdown sea modificado, mdBook reconstruirá automáticamente el sitio.
-
----
 
 ## Ingresar al sitio
 
 Abra un navegador web e ingrese a la siguiente dirección:
 
 ```text
-http://localhost:3000
+http://localhost:4000
 ```
 
 Desde esta dirección podrá navegar por toda la documentación generada por mdBook.
 
----
 
 ## Detener el servidor
 
-Para detener el servidor presione:
+1. Si inició el servidor con `docker compose up -d`, ó el contenedor fue iniciado mediante 
+Docker Compose, desde otra terminal ejecute:
+    ```
+    $ docker compose down
+    ```
 
-```text
-Ctrl + C
-```
-
-si se ejecutó manualmente.
-
-Si el contenedor fue iniciado mediante Docker Compose, desde otra terminal ejecute:
-
-```bash
-$ docker compose down
-```
-
-o
-
-```bash
-$ docker-compose down
-```
+2. si inició el servidor con `docker compose up`, presione:
+    ```
+    Ctrl + c
+    ```
 
 Obtendrá una salida similar a:
 
 ```text
-Stopping mdbook ... done
-Removing mdbook ... done
-Removing network yoltla-kb-mdbook_default
+[+] Running 2/2
+  ✔ Container Yoltla_Kb_Mdbook         Remove
+  ✔ Network yoltla-kb-mdbook_default   Remove
 ```
 
----
 
 ## Actualizar el repositorio
 
@@ -275,22 +202,9 @@ $ git checkout develop
 $ git pull
 ```
 
-Posteriormente reconstruya el libro:
+Posteriormente puede [iniciar el servidor](#iniciar-el-servidor): 
 
 ```bash
 $ docker compose up -d
 ```
 
-y vuelva a ejecutar:
-
-```bash
-$ mdbook build
-```
-
-o
-
-```bash
-$ mdbook serve --hostname 0.0.0.0
-```
-
-según el flujo de trabajo que desee utilizar.
